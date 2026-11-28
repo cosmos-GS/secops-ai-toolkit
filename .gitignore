@@ -1,0 +1,64 @@
+# ==============================================================================
+# SÉCURITÉ & SECRETS (NE JAMAIS PUBLIER SUR GITHUB)
+# ==============================================================================
+# Clés cryptographiques (SSH, GPG, WireGuard, Certificats)
+*.key
+*.pem
+*.asc
+*.gpg
+*.pub
+*.crt
+*.p12
+.gnupg/
+.ssh/
+
+# Fichiers d'environnement et de configuration contenant des secrets
+.env
+.env.*
+*.secret
+wg0.conf
+*private*
+
+# ==============================================================================
+# DONNÉES, LOGS & SCÉLLÉS FORENSIQUES
+# ==============================================================================
+# Journaux d'audit, captures réseau et données brutes
+*.log
+*.jsonl
+*.pcap
+*.pcapng
+scelles_forensiques/
+sauvegardes/
+*.tar.gz
+*.zip
+
+# Exports de résultats locaux (sauf si vous voulez publier un petit exemple)
+export_powerbi_secops.csv
+predictions_ml_secops.csv
+rapport_audit.json
+
+# ==============================================================================
+# ENVIRONNEMENT PYTHON & DATA SCIENCE
+# ==============================================================================
+# Caches Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environnements virtuels
+venv/
+env/
+.venv/
+
+# Notebooks Jupyter (éviter de publier des sorties contenant des données sensibles)
+.ipynb_checkpoints/
+
+# ==============================================================================
+# SYSTÈME D'EXPLOITATION & ÉDITEURS
+# ==============================================================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~

@@ -1,0 +1,22 @@
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "LectureDataScienceUniquement",
+            "Effect": "Allow",
+            "Principal": {
+                "AWS": "arn:aws:iam::123456789012:role/Role-DataScientist"
+            },
+            "Action": [
+                "s3:GetObject",
+                "s3:ListBucket"
+            ],
+            "Resource": "arn:aws:s3:::datalake-sante-gembloux/*",
+            "Condition": {
+                "IpAddress": {
+                    "aws:SourceIp": "10.10.10.0/24"
+                }
+            }
+        }
+    ]
+}
